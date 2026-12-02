@@ -2,7 +2,7 @@
 
 A hand-held electronics board built around an **Arduino Nano** with **nine 7-segment digits**, a **3×4 mechanical keypad**,
 **four operation switches (+, −, ×, R)** and indicator LEDs. Every digit is driven by its own **74HC595 shift register**, and
-all nine registers are daisy-chained, so the whole display needs only three Arduino pins (Clock, Latch, Data).
+all nine registers are daisy-chained, so the whole display needs only three Arduino pins (Clock, Latch, Data)..
 
 Designed in **EasyEDA** (2026) by *omarabdelrahim* – **Ant TechWorks**.
 
