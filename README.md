@@ -40,15 +40,14 @@ with LEDs, the Arduino Nano and the power supply.
 
 ## PCB Layout
 
-| Top + bottom copper | Bottom layer |
+| Top + bottom copper | Bottom + Top layer |
 |---|---|
 
 ## Optional 4×4 Keypad Module
 
 A small separate keypad PCB with 16 mechanical keys and an 8-pin connector. It uses the standard 4×4 matrix scheme
-(4 row lines + 4 column lines), shown below.
+(4 row lines + 4 column lines).
 
-| Built module | Matrix principle |
 
 
 ## Author
